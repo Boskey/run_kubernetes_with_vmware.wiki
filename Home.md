@@ -12,14 +12,14 @@ The wiki has instructions for the Hands on exercises that will be conducted duri
 ### 2. Download VKE CLI
 The VKE CLI will help us interact with the platform, fetch us the tokens needed to get authenticated access to the Kubernetes cluster
 
-Procedure
-1 In a browser, launch the VMware Cloud Services console.
+#### Procedure
+1. In a browser, launch the VMware Cloud Services console.
 https://console.cloud.vmware.com/
-2 Log in to your VMware Cloud services organization.
-3 On the VMware Kubernetes Engine tile, click Open.
+2. Log in to your VMware Cloud services organization.
+3. On the VMware Kubernetes Engine tile, click Open.
 This takes you to the VKE console.
-4 At the bottom of the left navigation pane, click Download CLI.
-5 After the download completes, move the vke executable to a common bin directory (for example,
+4. At the bottom of the left navigation pane, click Download CLI.
+5. After the download completes, move the vke executable to a common bin directory (for example,
 ~/bin or %UserProfile%\bin).
 *  For Linux or Mac OS X:
 `% mkdir ~/bin`
@@ -27,17 +27,21 @@ This takes you to the VKE console.
 *  For Windows:
 `mkdir %UserProfile%\bin`
 `copy vke.exe %UserProfile%\bin`
-6 Make sure your bin directory is accessible on your PATH.
+6. Make sure your bin directory is accessible on your PATH.
  * For Linux or Mac OS X:
 `% export PATH=$PATH:/Users/your-user-name/bin`
 * For Windows:
 `set PATH=%PATH%;%UserProfile%\bin`
-7 Make the file executable.
+7. Make the file executable.
 *  For Linux or Mac OS X:
 `% chmod +x ~/bin/vke`
  * For Windows:
 `attrib +x %UserProfile%\bin\vke.exe`
+8. Now change to a different directory and check the version to verify that the CLI is ready to use.
+`vke --version`
+
 ### 3. Download Kubectl
+
 ### 4. Login to VKE via CLI
 ### 5. Access Kubernetes Cluster via CLI
 
