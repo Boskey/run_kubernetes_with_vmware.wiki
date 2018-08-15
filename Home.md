@@ -1,4 +1,4 @@
-# Welcome to the *Run Kubernetes with VMware workshop wiki!*
+# Welcome to the **Run Kubernetes with VMware workshop wiki!**
 
 The wiki has instructions for the Hands on exercises that will be conducted during the Workshop. We will be using VMware Kubernetes Engine(VKE) for the labs. VKE already has Kubernetes clusters pre-provisioned for this workshop. You have been assigned to a pre-provisioned cluster in VKE. The clusters will be available 24 hours after the workshop if you need to continue working on them.
 
