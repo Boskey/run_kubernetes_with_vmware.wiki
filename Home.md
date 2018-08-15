@@ -41,13 +41,30 @@ This takes you to the VKE console.
 `vke --version`
 
 ### 3. Download Kubectl
-`Kubectl` is a command line interface for Kubernetes, it lets you interact with the Kubernetes cluster. Once logged in to the cluster Kubectl will be used anytime you want to deploy apps/services/provision storage etc. or need to query the cluster for existing pods/nodes/apsss/services etc. You can also interact with Kubernetes using the kubernetes dashboard if you prefer UI over CLI, the Kubernetes dashboard is available from the VKE console-->Cluster<name>-->Actions-->Open K8's UI
+`Kubectl` is a command line interface for Kubernetes, it lets you interact with the Kubernetes cluster. Once logged in to the cluster Kubectl will be used anytime you want to deploy apps/services/provision storage etc. or need to query the cluster for existing pods/nodes/apsss/services etc.
 
 Kubectl is available to download from the VKE Console page, once logged in to the console, 
 Click on Smart Clusters-->click on <name of your cluster>-->Actions -->Download kubectl
 
-### 4. Login to VKE via CLI
-### 5. Access Kubernetes Cluster via CLI
+Once downloaded, save the file in your environment <PATH> for you to be able to access it from any directory. Just like the vke CLI above.
+
+You can also interact with Kubernetes using the kubernetes dashboard if you prefer UI over CLI, the Kubernetes dashboard is available from the VKE console-->Cluster<name>-->Actions-->Open K8's UI
+
+### 4. Login to VKE via vke CLI
+
+So far we have downloaded the vke CLI and kubectl CLI, now we will login to VKE via the CLI to fetch the access tokens needed to talk to the clusters hosted in VKE via Kubectl
+
+Get access to the Organization ID and Refresh Tokens
+
+1.  Log in to the VKE console.
+Your user name and organization name are displayed in the tool bar at the top of the page.
+2.  Click on your user name in the tool bar.
+The drop-down menu displays an abbreviated organization ID below your organization name.
+3.  Click on the abbreviated organization ID.
+Your full organization ID is displayed. Copy and save the <Organization ID>
+
+
+### 5. Access Kubernetes Cluster via Kubectl 
 
 
 
