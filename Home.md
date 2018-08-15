@@ -80,6 +80,9 @@ Login using the Organization ID and Refresh Token
 
 ### 5. Access Kubernetes Cluster via Kubectl 
 
+You should now be able to interact with your cluster using kubectl, give kubectl a try , run below commands to see your cluster
 
+* `kubectl get pods` - Fetches the pods currently deployed in the cluster
+*` kubectl get svc` - Fetches the various services currently created in the cluster
 
 
