@@ -24,27 +24,23 @@ With Kubernetes, each of component needed for the app is defined in the deployme
 `kubectl create ns planespotter`
 `kubectl config set-context kubernetes-admin@kubernetes --namespace planespotter`
 
-3. create a storage class and add it to your Kubernetes environment
-
-`kubectl create -f storage_class.yaml`
-
-4. Create a persistent volume claim for mysql
+3. Create a persistent volume claim for mysql
 
 `kubectl create -f mysql_claim.yaml`
 
-5. Deploy the MySQL Pod
+4. Deploy the MySQL Pod
 
 `kubectl create -f mysql_pod.yaml`
 
-6.Deploy the App-Server Pod 
+5.Deploy the App-Server Pod 
 
 `kubectl create -f app-server-deployment_all_k8s.yaml`
 
-7. Deploy the Frontend
+6. Deploy the Frontend
 
 `kubectl create -f frontend-deployment_all_k8s.yaml`
 
-8. Deploy Redis and the ADSB Sync Service
+7. Deploy Redis and the ADSB Sync Service
 
 `kubectl create -f redis_and_adsb_sync_all_k8s.yaml`
 
