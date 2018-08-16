@@ -33,3 +33,4 @@ With Kubernetes, each of component needed for the app is defined in the deployme
 `kubectl create -f redis_and_adsb_sync_all_k8s.yaml`
 
 ** Planespotter app is now deployed and running!**
+
