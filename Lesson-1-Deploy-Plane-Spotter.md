@@ -48,7 +48,7 @@ With Kubernetes, each of component needed for the app is defined in the deployme
 
 `kubectl create -f redis_and_adsb_sync_all_k8s.yaml`
 
-** Planespotter app is now deployed and running!**
+**Planespotter app is now deployed and running!**
 
 ## Publishing deployed apps ##
 The planespotter  app has been deployed with micro-services created for each of the sub-components of the app, however, if you take a look at the services created they are all using the IP addresses from the clusters pool. These are not routable from outside the cluster. In order to expose a service to take incoming connections, we can create a node-port service type or a Load Balancer service type. For the plane spotter app we will be exposing the 'frontend' service with a load balancer. since we are using a cluster within VKE an AWS Load Balancer is automatically provisioned to do this. IF you are deploying the same app on Pivotal Container Service (PKS) then an NSX Load Balancer would be automatically created
