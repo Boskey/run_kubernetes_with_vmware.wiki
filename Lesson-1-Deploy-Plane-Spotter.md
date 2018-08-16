@@ -27,3 +27,9 @@ With Kubernetes, each of component needed for the app is defined in the deployme
 `kubectl create -f mysql_pod.yaml`
 6.Deploy the App-Server Pod 
 `kubectl create -f app-server-deployment_all_k8s.yaml`
+7. Deploy the Frontend
+`kubectl create -f frontend-deployment_all_k8s.yaml`
+8. Deploy Redis and the ADSB Sync Service
+`kubectl create -f redis_and_adsb_sync_all_k8s.yaml`
+
+** Planespotter app is now deployed and running!**
