@@ -43,7 +43,9 @@ Issue the below command to expose the planespotter-frontend
 Check the external URL/IP address assigned ( please wait for 2-5 minutes for the Loadbalancer to be spun up)
 `kubectl get svc planespotter-frontend-lb -o wide  --namespace planespotter`
 
-Click on the URL under the "External-IP" section to see the public URL/IP 
+Copy the URL/IP under the "External-IP" section and point your browser to that location. 
+**A freshly deployed app based on 4 micro-services is ready!**
 
 
-Get the expanded out put to 
+
+
