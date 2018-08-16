@@ -16,7 +16,8 @@ With Kubernetes, each of component needed for the app is defined in the deployme
 2. CD to planespotter/kubernetes
 * `for Windows : cd planespotter\kubernetes`
 * `for mac/linux : cd planespotter/kubernetes`
-
-
-
-
+2. Create namespace "planespotter" and use that namespace as default
+`kubectl create ns planespotter`
+`kubectl config set-context kubernetes-admin@kubernetes --namespace planespotte`r
+3. create a storage class and add it to your Kubernetes environment:
+`kubectl create -f storage_class.yaml`
