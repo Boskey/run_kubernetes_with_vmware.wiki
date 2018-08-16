@@ -15,3 +15,5 @@ With Kubernetes, each of component needed for the app is defined in the deployme
 `for mac/linux : cd planespotter/kubernetes`
 
 
+
+
