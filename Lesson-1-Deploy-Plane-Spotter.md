@@ -1,18 +1,21 @@
 # Deploy Plane Spotter App
 
+## Overview of App
 Now that we have a Kubernetes cluster, let's look the magic of Kubernetes by deploying an application. For this exercise we will be using an app called 'planespotter' developed by the very talented @yfauser [here](https://github.com/yfauser/planespotter). Planespotter essentially lets you query Aircraft data from FAA. It has the following components
 1. Front-end: User interface to take queries and showcase results
 2. API App server: to retrieve data from DB
 3. MySQL DB: Stores Aircraft registration data from FAA
 4. Redis-server: Memory cache server to fetch data of Aircrafts currently airborne
 
+## Deployment Procedure
+
 With Kubernetes, each of component needed for the app is defined in the deployment YAML. The deployment YAML identifies the base container image , the dependencies needed from the infrastructure etc. The yaml files also creates a API service that frontends the component-pod.
 
 1. Download the PlaneSpotter repo 
 `git clone https://github.com/yfauser/planespotter.git`
 2. CD to planespotter/kubernetes
-`for Windows : cd planespotter\kubernetes`
-`for mac/linux : cd planespotter/kubernetes`
+* `for Windows : cd planespotter\kubernetes`
+* `for mac/linux : cd planespotter/kubernetes`
 
 
 
