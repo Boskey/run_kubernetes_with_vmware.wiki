@@ -25,3 +25,5 @@ With Kubernetes, each of component needed for the app is defined in the deployme
 `kubectl create -f mysql_claim.yaml`
 5. Deploy the MySQL Pod
 `kubectl create -f mysql_pod.yaml`
+6.Deploy the App-Server Pod 
+`kubectl create -f app-server-deployment_all_k8s.yaml`
