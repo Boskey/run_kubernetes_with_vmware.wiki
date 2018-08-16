@@ -21,3 +21,7 @@ With Kubernetes, each of component needed for the app is defined in the deployme
 `kubectl config set-context kubernetes-admin@kubernetes --namespace planespotte`r
 3. create a storage class and add it to your Kubernetes environment:
 `kubectl create -f storage_class.yaml`
+4. Create a persistent volume claim for mysql:
+`kubectl create -f mysql_claim.yaml`
+5. Deploy the MySQL Pod
+`kubectl create -f mysql_pod.yaml`
