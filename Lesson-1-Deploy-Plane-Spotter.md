@@ -28,23 +28,23 @@ With Kubernetes, each of component needed for the app is defined in the deployme
 
 4. Create a persistent volume claim for mysql
 
-`kubectl create -f mysql_claim.yaml`
+`kubectl create -f https://github.com/Boskey/planespotter/blob/master/kubernetes/mysql_claim.yaml`
 
 5. Deploy the MySQL Pod
 
-`kubectl create -f mysql_pod.yaml`
+`kubectl create -f https://github.com/Boskey/planespotter/blob/master/kubernetes/mysql_pod.yaml`
 
 6. Deploy the App-Server Pod 
 
-`kubectl create -f app-server-deployment_all_k8s.yaml`
+`kubectl create -f https://github.com/Boskey/planespotter/blob/master/kubernetes/app-server-deployment_all_k8s.yaml`
 
 7. Deploy the Frontend
 
-`kubectl create -f frontend-deployment_all_k8s.yaml`
+`kubectl create -f https://github.com/Boskey/planespotter/blob/master/kubernetes/frontend-deployment_all_k8s.yaml`
 
 8. Deploy Redis and the ADSB Sync Service
 
-`kubectl create -f redis_and_adsb_sync_all_k8s.yaml`
+`kubectl create -f https://github.com/Boskey/planespotter/blob/master/kubernetes/redis_and_adsb_sync_all_k8s.yaml`
 
 **Planespotter app is now deployed and running!**
 
