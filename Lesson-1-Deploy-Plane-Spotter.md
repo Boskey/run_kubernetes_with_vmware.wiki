@@ -23,6 +23,7 @@ With Kubernetes, each of component needed for the app is defined in the deployme
 3. Create namespace "planespotter" and use that namespace as default
 
 `kubectl create ns planespotter`
+
 `kubectl config set-context kubernetes-admin@kubernetes --namespace planespotter`
 
 4. Create a persistent volume claim for mysql
