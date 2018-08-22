@@ -48,7 +48,7 @@ Click on Smart Clusters-->click on <name of your cluster>-->Actions -->Download 
 
 Once downloaded, save the file in your environment <PATH> for you to be able to access it from any directory. Just like the vke CLI above.
 
-You can also interact with Kubernetes using the kubernetes dashboard if you prefer UI over CLI, the Kubernetes dashboard is available from the VKE console-->_&Your-Cluster-Name&_>-->Actions-->Open K8's UI
+You can also interact with Kubernetes using the kubernetes dashboard if you prefer UI over CLI, the Kubernetes dashboard is available from the VKE console-->_Your-Cluster-Name_>-->Actions-->Open K8's UI
 
 ### 4. Login to VKE via vke CLI
 
@@ -74,7 +74,7 @@ Login using the Organization ID and Refresh Token
 `vke folder set SharedFolder`
 `vke project set SharedProject`
 3.  Fetch Kubectl auth for your cluster, **replace your-cluster-name with the name of the cluster assigned to you**
-`vke cluster merge-kubectl-auth your-cluster-name`
+`vke cluster merge-kubectl-auth (your-cluster-name)`
 
 ### 5. Access Kubernetes Cluster via Kubectl 
 
