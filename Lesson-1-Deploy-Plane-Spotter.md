@@ -14,33 +14,34 @@ With Kubernetes, each of component needed for the app is defined in the deployme
 1. Download the PlaneSpotter repo 
 
 `git clone https://github.com/yfauser/planespotter.git`
+
 2. CD to planespotter/kubernetes
 
 * `for Windows : cd planespotter\kubernetes`
 * `for mac/linux : cd planespotter/kubernetes`
 
-2. Create namespace "planespotter" and use that namespace as default
+3. Create namespace "planespotter" and use that namespace as default
 
 `kubectl create ns planespotter`
 `kubectl config set-context kubernetes-admin@kubernetes --namespace planespotter`
 
-3. Create a persistent volume claim for mysql
+4. Create a persistent volume claim for mysql
 
 `kubectl create -f mysql_claim.yaml`
 
-4. Deploy the MySQL Pod
+5. Deploy the MySQL Pod
 
 `kubectl create -f mysql_pod.yaml`
 
-5.Deploy the App-Server Pod 
+6. Deploy the App-Server Pod 
 
 `kubectl create -f app-server-deployment_all_k8s.yaml`
 
-6. Deploy the Frontend
+7. Deploy the Frontend
 
 `kubectl create -f frontend-deployment_all_k8s.yaml`
 
-7. Deploy Redis and the ADSB Sync Service
+8. Deploy Redis and the ADSB Sync Service
 
 `kubectl create -f redis_and_adsb_sync_all_k8s.yaml`
 
