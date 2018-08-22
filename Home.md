@@ -41,7 +41,7 @@ This takes you to the VKE console.
 `vke --version`
 
 ### 3. Download Kubectl
-`Kubectl` is a command line interface for Kubernetes, it lets you interact with the Kubernetes cluster. Once logged in to the cluster Kubectl will be used anytime you want to deploy apps/services/provision storage etc. or need to query the cluster for existing pods/nodes/apsss/services etc.
+`Kubectl` is a command line interface for Kubernetes, it lets you interact with the Kubernetes cluster. Once logged in to the cluster Kubectl will be used anytime you want to deploy apps/services/provision storage etc. or need to query the cluster for existing pods/nodes/apps/services etc.
 
 Kubectl is available to download from the VKE Console page, once logged in to the console, 
 Click on Smart Clusters-->click on <name of your cluster>-->Actions -->Download kubectl
