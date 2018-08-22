@@ -62,11 +62,9 @@ Your user name and organization name are displayed in the tool bar at the top of
 The drop-down menu displays an abbreviated organization ID below your organization name.
 3.  Click on the abbreviated organization ID.
 Your full organization ID is displayed. Copy and save the 'Organization ID' ( The UI is a bit tricky, please ensure you have copied the entire Org ID, it should have 5 groups of characters separated by Hyphen)
-4. To see your access key, click View My Profile in the drop-down menu.
-Your profile information, including the access key, is displayed.
+4. To see your OAuth Refresh Token, click View My Account in the drop-down menu on the tool bar
+Click on API Tokens, and copy the token. If there is no token click "Generate Key" and copy it
     If you are generating an access key for the first time, click Generate Key.
-5.  On the My Profile page, click Manage Tokens to see your refresh token.
-Alternatively, you can click on your user name in the toolbar and then click OAuth Refresh Token.
 Save the 'refresh token'
 
 Login using the Organization ID and Refresh Token
