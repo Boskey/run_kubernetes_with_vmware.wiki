@@ -74,7 +74,7 @@ Login using the Organization ID and Refresh Token
 `vke folder set SharedFolder`
 `vke project set SharedProject`
 3.  Fetch Kubectl auth for your cluster, **replace your-cluster-name with the name of the cluster assigned to you**
-`vke cluster merge-kubectl-auth your-cluster-name`
+`vke cluster merge-kubectl-auth _your-cluster-name_`
 
 ### 5. Access Kubernetes Cluster via Kubectl 
 
