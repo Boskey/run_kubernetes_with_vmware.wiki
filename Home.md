@@ -67,7 +67,7 @@ Click on API Tokens, and copy the token. If there is no token click "Generate Ke
     If you are generating an access key for the first time, click Generate Key.
 Save the 'refresh token' 
 
-*Please treat this Refresh Token as your Password and DO NOT SHARE it with others*
+**Please treat this Refresh Token as your Password and DO NOT SHARE it with others**
 
 Login using the Organization ID and Refresh Token
 1. Login to vke, replace the 'organization-id' and 'refresh-token' with the one you retrieved above (omit the quotes).
