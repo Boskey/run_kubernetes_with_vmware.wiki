@@ -61,7 +61,7 @@ Your user name and organization name are displayed in the tool bar at the top of
 2.  Click on your user name in the tool bar.
 The drop-down menu displays an abbreviated organization ID below your organization name.
 3.  Click on the abbreviated organization ID.
-Your full organization ID is displayed. Copy and save the 'Organization ID'
+Your full organization ID is displayed. Copy and save the 'Organization ID' ( The UI is a bit tricky, please ensure you have copied the entire Org ID, it should have 5 groups of characters separated by Hyphen)
 4. To see your access key, click View My Profile in the drop-down menu.
 Your profile information, including the access key, is displayed.
     If you are generating an access key for the first time, click Generate Key.
