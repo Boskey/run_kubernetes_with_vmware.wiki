@@ -11,38 +11,29 @@ Now that we have a Kubernetes cluster, let's look at the magic of Kubernetes by 
 
 With Kubernetes, each of component needed for the app is defined in the deployment YAML. The deployment YAML identifies the base container image , the dependencies needed from the infrastructure etc. The yaml files also creates a API service that frontends the component-pod.
 
-1. Download the PlaneSpotter repo 
-
-`git clone https://github.com/Boskey/planespotter/tree/master/kubernetes`
-
-2. CD to planespotter/kubernetes
-
-* `for Windows : cd planespotter\kubernetes`
-* `for mac/linux : cd planespotter/kubernetes`
-
-3. Create namespace "planespotter" and use that namespace as default
+1. Create namespace "planespotter" and use that namespace as default
 
 `kubectl create ns planespotter`
 
 `kubectl config set-context kubernetes-admin@kubernetes --namespace planespotter`
 
-4. Create a persistent volume claim for mysql
+2. Create a persistent volume claim for mysql
 
 `kubectl create -f https://github.com/Boskey/planespotter/blob/master/kubernetes/mysql_claim.yaml`
 
-5. Deploy the MySQL Pod
+3. Deploy the MySQL Pod
 
 `kubectl create -f https://github.com/Boskey/planespotter/blob/master/kubernetes/mysql_pod.yaml`
 
-6. Deploy the App-Server Pod 
+4. Deploy the App-Server Pod 
 
 `kubectl create -f https://github.com/Boskey/planespotter/blob/master/kubernetes/app-server-deployment_all_k8s.yaml`
 
-7. Deploy the Frontend
+5. Deploy the Frontend
 
 `kubectl create -f https://github.com/Boskey/planespotter/blob/master/kubernetes/frontend-deployment_all_k8s.yaml`
 
-8. Deploy Redis and the ADSB Sync Service
+6. Deploy Redis and the ADSB Sync Service
 
 `kubectl create -f https://github.com/Boskey/planespotter/blob/master/kubernetes/redis_and_adsb_sync_all_k8s.yaml`
 
