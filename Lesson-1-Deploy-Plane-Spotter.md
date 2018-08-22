@@ -13,7 +13,7 @@ With Kubernetes, each of component needed for the app is defined in the deployme
 
 1. Download the PlaneSpotter repo 
 
-`git clone https://github.com/yfauser/planespotter.git`
+`git clone https://github.com/Boskey/planespotter/tree/master/kubernetes`
 
 2. CD to planespotter/kubernetes
 
