@@ -71,10 +71,15 @@ Save the 'refresh token'
 
 Login using the Organization ID and Refresh Token
 1. Login to vke, replace the 'organization-id' and 'refresh-token' with the one you retrieved above (omit the quotes).
-`vke account login -t 'organization-id' -r 'refresh-token`
+
+`vke account login -t 'organization-id' -r 'refresh-token'`
+
 2. Set folder and project within VKE 
+
 `vke folder set SharedFolder`
+
 `vke project set SharedProject`
+
 3.  Fetch Kubectl auth for your cluster, **replace <your-cluster-name> with the name of the cluster assigned to you in the command below**
 
 `vke cluster merge-kubectl-auth <your-cluster-name>`
