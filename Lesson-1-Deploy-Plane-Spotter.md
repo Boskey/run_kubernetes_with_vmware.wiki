@@ -45,7 +45,7 @@ The planespotter  app has been deployed with micro-services created for each of 
 Issue the below command to expose the planespotter-frontend 
 
 
-**Please change the name of the Load balancer to include your cluster name **
+****Please change the name of the Load balancer to include your cluster name** **
 
 `kubectl expose deployment planespotter-frontend --name=<planespotter-frontend-lb-your-cluster-name> --port=80 --target-port=80 --type=LoadBalancer --namespace=planespotter`
 
