@@ -61,11 +61,13 @@ Your user name and organization name are displayed in the tool bar at the top of
 2.  Click on your user name in the tool bar.
 The drop-down menu displays an abbreviated organization ID below your organization name.
 3.  Click on the abbreviated organization ID.
-Your full organization ID is displayed. Copy and save the 'Organization ID' ( The UI is a bit tricky, please ensure you have copied the entire Org ID, it should have 5 groups of characters separated by Hyphen)
+Your full organization ID is displayed. Copy and save the 'Organization ID' ( The UI is a bit tricky, please ensure you have double clicked on the truncated ID to expand it and copied the entire Org ID, it should have 5 groups of characters separated by Hyphen)
 4. To see your OAuth Refresh Token, click View My Account in the drop-down menu on the tool bar
 Click on API Tokens, and copy the token. If there is no token click "Generate Key" and copy it
     If you are generating an access key for the first time, click Generate Key.
-Save the 'refresh token'
+Save the 'refresh token' 
+
+*Please treat this Refresh Token as your Password and DO NOT SHARE it with others*
 
 Login using the Organization ID and Refresh Token
 1. Login to vke, replace the 'organization-id' and 'refresh-token' with the one you retrieved above (omit the quotes).
