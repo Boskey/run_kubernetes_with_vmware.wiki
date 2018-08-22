@@ -75,7 +75,7 @@ Login using the Organization ID and Refresh Token
 2. Set folder and project within VKE 
 `vke folder set SharedFolder`
 `vke project set SharedProject`
-3.  Fetch Kubectl auth for your cluster, **replace your-cluster-name with the name of the cluster assigned to you**
+3.  Fetch Kubectl auth for your cluster, **replace <your-cluster-name> with the name of the cluster assigned to you in the command below**
 
 `vke cluster merge-kubectl-auth <your-cluster-name>`
 
