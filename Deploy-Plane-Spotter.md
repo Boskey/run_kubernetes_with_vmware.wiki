@@ -32,7 +32,17 @@ You should see the planespotter namespace created along with others like, vke-sy
 
 2. Create a persistent volume claim for mysql
 
+The below command will generate a persistent volume claim needed to store data for the MySQl server , this claim will generate a 2 GB volume which is derived from a storage class "Default" pre-provisioned at the the cluster.
+
+Explore the YAML file to see what will be claimed, the volume type, the amount of storage needed etc.The file is here
+
+https://github.com/Boskey/planespotter/blob/master/kubernetes/mysql_claim.yaml
+
 `kubectl create -f https://github.com/Boskey/planespotter/blob/master/kubernetes/mysql_claim.yaml`
+
+Verify the persistent volume has been generated.
+ 
+`kubectl get pv`
 
 3. Deploy the MySQL Pod
 
