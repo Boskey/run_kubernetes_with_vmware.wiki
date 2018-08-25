@@ -74,6 +74,16 @@ Verify all the pods needed for front-end, redis, DBC Sync services and App serve
 
 **Planespotter app is now deployed and running!**
 
+
+When we were deploying the various app components ( micro-services) needed for planespotter, we were also building services for each component. The service creation is necessary so that the pods associated with each component can talk to each other. The service binds ports needed for the component to the cluster's internal Pod network. (Similar to SNAT/DNAT)
+
+Check all the services that were created for each component. You can also explore the YAML file to see how the services were specified.
+
+`kubectl get services --namespace planespotter`
+
+You should see a service created for each component, like MySQL, frontend, app-server etc. Also note the Type of service, each one is a "Cluster IP" type with NO External-IP allocated to them
+
+
 ## Publishing deployed apps ##
 The planespotter  app has been deployed with micro-services created for each of the sub-components of the app, however, if you take a look at the services created they are all using the IP addresses from the clusters pool. These are not routable from outside the cluster. In order to expose a service to take incoming connections, we can create a node-port service type or a Load Balancer service type. For the plane spotter app we will be exposing the 'frontend' service with a load balancer. since we are using a cluster within VKE an AWS Load Balancer is automatically provisioned to do this. IF you are deploying the same app on Pivotal Container Service (PKS) then an NSX Load Balancer would be automatically created
 
