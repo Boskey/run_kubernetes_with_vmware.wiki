@@ -13,8 +13,6 @@ The deployment YAML for pmanespotter-frontend has specified 2 replica sets, henc
 
 Go ahead, take a look at the planespotter deployment YAML here! https://github.com/Boskey/planespotter/blob/master/kubernetes/frontend-deployment_all_k8s.yaml
 
-All the Deployment files neede
-
 ## Deployment Procedure
 
 With Kubernetes, each of component needed for the app is defined in the deployment YAML. The deployment YAML identifies the base container image , the dependencies needed from the infrastructure etc. The yaml files also creates a API service that frontends the component-pod.
