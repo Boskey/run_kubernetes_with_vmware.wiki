@@ -48,9 +48,17 @@ Verify the persistent volume has been generated.
 
 `kubectl create -f https://github.com/Boskey/planespotter/blob/master/kubernetes/mysql_pod.yaml`
 
+This will deploy MySQL server which will utilize the Persistent Volume created in the above step. 
+Verify the MySQL server app has been deployed
+
+`kubectl get pods --namespace planespotter`
+
+You should see pods created with name MySQL.
+
 4. Deploy the App-Server Pod 
 
 `kubectl create -f https://github.com/Boskey/planespotter/blob/master/kubernetes/app-server-deployment_all_k8s.yaml`
+
 
 5. Deploy the Frontend
 
@@ -59,6 +67,10 @@ Verify the persistent volume has been generated.
 6. Deploy Redis and the ADSB Sync Service
 
 `kubectl create -f https://github.com/Boskey/planespotter/blob/master/kubernetes/redis_and_adsb_sync_all_k8s.yaml`
+
+Verify all the pods needed for front-end, redis, DBC Sync services and App server have been deployed.
+
+`kubectl get pods --namespace planespotter`
 
 **Planespotter app is now deployed and running!**
 
