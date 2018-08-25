@@ -92,4 +92,4 @@ You should now be able to interact with your cluster using kubectl, give kubectl
 * `kubectl get pods` - Fetches the pods currently deployed in the cluster.
 * `kubectl get svc` - Fetches the various services currently created in the cluster.
 
-### Proceed to Deploying you app on Kubernetes Cluster here https://github.com/Boskey/run_kubernetes_with_vmware/wiki/Lesson-1-Deploy-Plane-Spotter
+### Proceed to Deploying you app on Kubernetes Cluster here https://github.com/Boskey/run_kubernetes_with_vmware/wiki/Deploy-Plane-Spotter
