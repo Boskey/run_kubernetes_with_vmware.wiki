@@ -6,9 +6,10 @@ Issue the below command to expose the planespotter-frontend
 
 `kubectl expose deployment planespotter-frontend --name=<planespotter-frontend-lb-your-cluster-name> --port=80 --target-port=80 --type=LoadBalancer --namespace=planespotter`
 
-Check the external URL/IP address assigned ( please wait for 2-5 minutes for the Load Balancer to be spun up)
+Check the external URL/IP address assigned 
+**please wait for 2-5 minutes for the Load Balancer to be spun up**
 
-**Replace the name below with the name you used in the previous step**
+****Replace the name below with the name you used in the previous step****
 
 `kubectl get svc <planespotter-frontend-lb-your-cluster-name> -o wide --namespace planespotter`
 
