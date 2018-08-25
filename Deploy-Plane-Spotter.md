@@ -83,7 +83,7 @@ Check all the services that were created for each component. You can also explor
 
 You should see a service created for each component, like MySQL, frontend, app-server etc. Also note the Type of service, each one is a "Cluster IP" type with NO External-IP allocated to them.
 
-Continue to Publishing the Planespotter app
+## Continue to Publishing the Planespotter app
 
 https://github.com/Boskey/run_kubernetes_with_vmware/wiki/Publish-Planespotter-App
 
