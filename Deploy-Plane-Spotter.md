@@ -62,11 +62,11 @@ You should see pods created with name MySQL.
 
 5. Deploy the Frontend
 
-`kubectl create -f https://github.com/Boskey/planespotter/blob/master/kubernetes/frontend-deployment_all_k8s.yaml`
+`kubectl create -f https://raw.githubusercontent.com/Boskey/planespotter/master/kubernetes/frontend-deployment_all_k8s.yaml`
 
 6. Deploy Redis and the ADSB Sync Service
 
-`kubectl create -f https://github.com/Boskey/planespotter/blob/master/kubernetes/redis_and_adsb_sync_all_k8s.yaml`
+`kubectl create -f https://raw.githubusercontent.com/Boskey/planespotter/master/kubernetes/redis_and_adsb_sync_all_k8s.yaml`
 
 Verify all the pods needed for front-end, redis, DBC Sync services and App server have been deployed.
 
