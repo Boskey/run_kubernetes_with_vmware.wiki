@@ -23,6 +23,13 @@ With Kubernetes, each of component needed for the app is defined in the deployme
 
 `kubectl config set-context kubernetes-admin@kubernetes --namespace planespotter`
 
+This will create a private namespace for us to deploy all the application components into.
+Verify your namespace has been created
+
+`kubectl get namespaces`
+
+You should see the planespotter namespace created along with others like, vke-system, kube-system etc.
+
 2. Create a persistent volume claim for mysql
 
 `kubectl create -f https://github.com/Boskey/planespotter/blob/master/kubernetes/mysql_claim.yaml`
