@@ -57,7 +57,7 @@ So far we have downloaded the vke CLI and kubectl CLI, now we will login to VKE 
 
 Get access to the Organization ID and Refresh Tokens
 
-1.  Log in to the VKE console.
+1.  Go back to the VKE web interface
 Your user name and organization name are displayed in the tool bar at the top of the page.
 2.  Click on your user name in the tool bar.
 The drop-down menu displays an abbreviated organization ID below your organization name.
