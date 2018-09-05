@@ -15,7 +15,7 @@ Go ahead, take a look at the planespotter deployment YAML here! https://github.c
 
 ## Deployment Procedure
 
-With Kubernetes, each of component needed for the app is defined in the deployment YAML. The deployment YAML identifies the base container image , the dependencies needed from the infrastructure etc. The yaml files also creates a API service that frontends the component-pod.
+With Kubernetes, each component needed for the app is defined in the deployment YAML. The deployment YAML identifies the base container image , the dependencies needed from the infrastructure etc. The yaml files also creates a API service that frontends the component-pod.
 
 1. Create namespace "planespotter" and use that namespace as default
 
