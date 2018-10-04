@@ -66,7 +66,7 @@ Click on 'Developer Center' and click the Overview tab, once there you will see 
 **Please treat this Refresh Token as your Password and DO NOT SHARE it with others**
 
 Login using the Organization ID and Refresh Token
-1. Login to vke, copy paste the VKE Login command from above and replace 'your-refresh-token' with the one you retrieved above (omit the quotes).
+1. Login to vke, copy paste the VKE Login command from above (step1) and replace 'your-refresh-token' with the one you retrieved above (step 2)(omit the quotes).
 
 `vke account login -t 'your-organization-id' -r 'your-refresh-token'`
 
