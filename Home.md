@@ -19,7 +19,7 @@ https://console.cloud.vmware.com/
 2. Log in to your VMware Cloud services organization.
 3. On the VMware Kubernetes Engine tile, click Open.
 This takes you to the VKE console.
-4. At the bottom of the left navigation pane, click Download CLI.
+4. Click on 'Developer Center', once there click the text 'DOWNLOAD THE VKE CLI'. Click on 'Downloads' and select the version based on the operating system you are working on.
 5. After the download completes, move the vke executable to a common bin directory (for example,
 ~/bin or %UserProfile%\bin).
 *  For Linux or Mac OS X:
