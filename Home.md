@@ -10,7 +10,7 @@ The wiki has instructions for the Hands on exercises that will be conducted duri
 * One of the Proctors for the Workshop should have assigned you a Kubernetes Cluster <name> that's already pre-created and assigned to you, please have the cluster name handy. 
 * If you haven't received the invitation email or do not know the name of the Kubernetes Cluster assigned to you, please reach out to one of the proctors.
 
-### 2. Download VKE CLI
+### 2. Download VKE CLI and Kubectl
 The VKE CLI will help us interact with the platform, fetch us the tokens needed to get authenticated access to the Kubernetes cluster
 
 #### Procedure
@@ -20,7 +20,8 @@ https://console.cloud.vmware.com/
 3. On the VMware Kubernetes Engine tile, click Open.
 This takes you to the VKE console.
 4. Click on 'Developer Center', once there click the text 'DOWNLOAD THE VKE CLI'. Click on 'Downloads' and select the version based on the operating system you are working on.
-5. After the download completes, move the vke executable to a common bin directory (for example,
+5. Also on the same page, download kubectl by clicking the downalod button under the kubectl tile.
+6. After the download completes, move the vke executable to a common bin directory (for example,
 ~/bin or %UserProfile%\bin).
 *  For Linux or Mac OS X:
 `% mkdir ~/bin`
@@ -28,30 +29,29 @@ This takes you to the VKE console.
 *  For Windows:
 `mkdir %UserProfile%\bin`
 `copy vke.exe %UserProfile%\bin`
-6. Make sure your bin directory is accessible on your PATH.
+7. Make sure your bin directory is accessible on your PATH.
  * For Linux or Mac OS X:
 `% export PATH=$PATH:/Users/your-user-name/bin`
 * For Windows:
 `set PATH=%PATH%;%UserProfile%\bin`
-7. Make the file executable.
+8. Make the file executable.
 *  For Linux or Mac OS X:
 `% chmod +x ~/bin/vke`
  * For Windows:
 `attrib +x %UserProfile%\bin\vke.exe`
-8. Now change to a different directory and check the version to verify that the CLI is ready to use.
+9. Now change to a different directory and check the version to verify that the CLI is ready to use.
 `vke --version`
 
-### 3. Download Kubectl
 `Kubectl` is a command line interface for Kubernetes, it lets you interact with the Kubernetes cluster. Once logged in to the cluster Kubectl will be used anytime you want to deploy apps/services/provision storage etc. or need to query the cluster for existing pods/nodes/apps/services etc.
 
-Kubectl is available to download from the VKE Console page, once logged in to the console, 
-Click on Smart Clusters-->click on <name of your cluster>-->Actions -->Download kubectl
+Kubectl is also available to download from the VKE Console page, once logged in to the console, 
+Click on Developer-->click on <name of your cluster>-->Actions -->Download kubectl
 
 Once downloaded, save the file in your environment <PATH> for you to be able to access it from any directory. Just like the vke CLI above.
 
 You can also interact with Kubernetes using the kubernetes dashboard if you prefer UI over CLI, the Kubernetes dashboard is available from the VKE console-->_Your-Cluster-Name_>-->Actions-->Open K8's UI
 
-### 4. Login to VKE via vke CLI
+### 3. Login to VKE via vke CLI
 
 So far we have downloaded the vke CLI and kubectl CLI, now we will login to VKE via the CLI to fetch the access tokens needed to talk to the clusters hosted in VKE via Kubectl
 
