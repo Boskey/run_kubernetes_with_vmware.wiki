@@ -5,22 +5,22 @@ https://github.com/Boskey/planespotter/blob/master/kubernetes/frontend-deploymen
 **Notice where it says replica: 2**
 
 ---begin--snippet-----
-> apiVersion: apps/v1beta1
-> kind: Deployment
-> metadata:
->   name: planespotter-frontend
->   namespace: planespotter
->   labels:
->     app: planespotter-frontend
->     tier: frontend
-> spec:
->   replicas: 2
->   selector:
->     matchLabels:
->       app: planespotter-frontend
->   template:
->     metadata:
->       labels:
->         app: planespotter-frontend
->         tier: frontend
+`apiVersion: apps/v1beta1`
+`kind: Deployment`
+`metadata:`
+  `name: planespotter-frontend`
+  `namespace: planespotter`
+  `labels:`
+    `app: planespotter-frontend`
+    `tier: frontend`
+`spec:`
+  `replicas: 2`
+  `selector:`
+    `matchLabels:`
+      `app: planespotter-frontend`
+  `template:`
+    `metadata:`
+      `labels:`
+        `app: planespotter-frontend`
+        `tier: frontend`
 ---end--snippet---
