@@ -16,3 +16,5 @@ Check the external URL/IP address assigned
 Copy the URL/IP under the "External-IP" section and point your browser to that location.
 
 A freshly deployed app based on 4 micro-services is ready!
+
+Next Exercise: Understanding how Kubernetes Maintains state by looking at an example of ReplicaSets. Follow the Exercises here
