@@ -17,4 +17,4 @@ Copy the URL/IP under the "External-IP" section and point your browser to that l
 
 A freshly deployed app based on 4 micro-services is ready!
 
-Next Exercise: Understanding how Kubernetes Maintains state by looking at an example of ReplicaSets. Follow [Kubernetes ReplicaSets](https://github.com/Boskey/run_kubernetes_with_vmware/wiki/Kubernetes-Replicasets) exercises. 
+## # Next Exercise: Understanding how Kubernetes Maintains state by looking at an example of ReplicaSets. Follow [Kubernetes ReplicaSets](https://github.com/Boskey/run_kubernetes_with_vmware/wiki/Kubernetes-Replicasets) exercises. 
