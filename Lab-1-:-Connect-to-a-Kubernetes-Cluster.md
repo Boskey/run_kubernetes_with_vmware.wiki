@@ -112,6 +112,22 @@ Give the following inputs
 
 Click Deploy
 
+This will Deploy Nginx, an http Proxy server.
+
+Wait for a few seconds and refresh the page. Observe the various Kubernetes objects that were created for this Deployment by clicking on 'Pods', 'Deployments', 'Services', 'Replica Sets' etc. in the LHS Menu.
+
+You will see:
+
+* 1 `Deployment` Resource created for app 'Nginx'
+* 2 `Pods` created with nginx Containers in it since we asked Kuebrnetes do Deploy 2 instances
+* 1 `Replica sets` that makes sure there are always 2 instances of the pod nginx running
+* 1 `Service` that ensures other pods running in the cluster can access nginx ( Internal only)
+
+
+
+
+
+
 
 
 
