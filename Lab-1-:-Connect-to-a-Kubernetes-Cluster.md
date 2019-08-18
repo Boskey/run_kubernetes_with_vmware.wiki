@@ -20,7 +20,9 @@ https://console.cloud.vmware.com/
 3. On the VMware Cloud PKS tile, click Open.
 This takes you to the Cloud PKS console.
 4. Click on 'Developer Center', once there click the text 'DOWNLOAD THE VMWARE CLOUD PKS CLI'. Click on 'Downloads' and select the version based on the operating system you are working on.
+
 _NOTE: The Cloud PKS CLI is called 'vke' ( The product was originally called VKE)_
+
 5. Also on the same page, download `kubectl` by clicking the download button under the kubectl tile.
 6. After the download completes, move the vke executable to a common bin directory (for example,
 ~/bin or %UserProfile%\bin).
@@ -45,21 +47,18 @@ _NOTE: The Cloud PKS CLI is called 'vke' ( The product was originally called VKE
 
 `Kubectl` is a command line interface for Kubernetes, it lets you interact with the Kubernetes cluster. Once logged in to the cluster Kubectl will be used anytime you want to deploy apps/services/provision storage etc. or need to query the cluster for existing pods/nodes/apps/services etc.
 
-Kubectl is also available to download from the VKE Console page, once logged in to the console, 
-Click on Developer-->click on <name of your cluster>-->Actions -->Download kubectl
-
 Once downloaded, save the file in your environment <PATH> for you to be able to access it from any directory. Just like the vke CLI above.
 
-You can also interact with Kubernetes using the kubernetes dashboard if you prefer UI over CLI, the Kubernetes dashboard is available from the VKE console-->_Your-Cluster-Name_>-->Actions-->Open K8's UI
+You can also interact with Kubernetes using the kubernetes dashboard if you prefer UI over CLI, the Kubernetes dashboard is available from the Cloud PKS console-->_Your-Cluster-Name_>-->Actions-->Open K8's UI
 
-### 3. Login to VKE via vke CLI
+### 3. Login to Cloud PKS via vke CLI
 
-So far we have downloaded the vke CLI and kubectl CLI, now we will login to VKE via the CLI to fetch the access tokens needed to talk to the clusters hosted in VKE via Kubectl
+So far we have downloaded the Cloud PKS CLI and kubectl CLI, now we will login to Cloud PKS via the CLI to fetch the access tokens needed to talk to the clusters
 
 Get access to the Organization ID and Refresh Tokens
 
-1.  Go back to the VKE web interface
-Click on 'Developer Center' and click the Overview tab, once there you will see the CLI to login to VKE with the organization ID , copy the entire command like and store it in a note pad.
+1.  Go back to the Cloud PKS web interface
+Click on 'Developer Center' and click the Overview tab, once there you will see the CLI to login to Cloud PKS with the organization ID , copy the entire command like and store it in a note pad.
 
 2. On the same page, click on 'Get your Refresh Token', this will redirect the browser to the 'My Accounts' page and you will see your OAuth Refresh Token, copy the token. If there is no token click "Generate Key" and copy it.
  Save the 'refresh token' 
@@ -67,7 +66,7 @@ Click on 'Developer Center' and click the Overview tab, once there you will see 
 **Please treat this Refresh Token as your Password and DO NOT SHARE it with others**
 
 Login using the Organization ID and Refresh Token
-1. Login to vke, copy paste the VKE Login command from above (step1) and replace 'your-refresh-token' with the one you retrieved above (step 2)(omit the quotes).
+1. Login to Cloud PKS, copy paste the login command from above (step1) and replace 'your-refresh-token' with the one you retrieved above (step 2)(omit the quotes).
 
 `vke account login -t 'your-organization-id' -r 'your-refresh-token'`
 
@@ -78,6 +77,8 @@ Login using the Organization ID and Refresh Token
 `vke project set SharedProject`
 
 3.  Fetch Kubectl auth for your cluster, **replace <your-cluster-name> with the name of the cluster assigned to you in the command below**
+
+This will fetch the authentication token for your cluster and store it in your ~./kubeconfig file. The access token is what helps us authenticate against the cluster.
 
 `vke cluster merge-kubectl-auth <your-cluster-name>`
 
