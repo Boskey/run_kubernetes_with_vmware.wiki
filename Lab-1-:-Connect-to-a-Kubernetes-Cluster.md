@@ -1,26 +1,27 @@
 # Welcome to the **Run Kubernetes with VMware workshop wiki!**
 
-The wiki has instructions for the Hands on exercises that will be conducted during the Workshop. We will be using VMware Kubernetes Engine(VKE) for the labs. VKE already has Kubernetes clusters pre-provisioned for this workshop. You have been assigned to a pre-provisioned cluster in VKE. The clusters will be available 24 hours after the workshop if you need to continue working on them.
+The wiki has instructions for the Hands on exercises that will be conducted during the Workshop. We will be using VMware Cloud PKS for the labs. VMware Cloud PKS already has Kubernetes clusters pre-provisioned for this workshop. You have been assigned to a pre-provisioned cluster in Cloud PKS. The clusters will be available 24 hours after the workshop if you need to continue working on them.
 
 ## Lab 1: Setup/Configuration
 
-### 1. Register/Login to VKE
-* By now you should have an invitation email to login to VMware Kubernetes Engine (VKE), please follow instructions in the email to sign-up as a user for VKE 
-* In order to register for VKE, you will need to have a login in 'My VMware'. If you already have a login in 'My VMware' using the same email address you used for registration you don't have to create a new one. Else, you will be directed to create a 'My VMworld' ID.
-* One of the Proctors for the Workshop should have assigned you a Kubernetes Cluster <name> that's already pre-created and assigned to you, please have the cluster name handy. 
+### 1. Register/Login to Cloud PKS
+* By now you should have an invitation email to login to VMware Cloud PKS, please follow instructions in the email to sign-up as a user for VKE 
+* In order to register, you will need to have a login in 'My VMware'. If you already have a login in 'My VMware' using the same email address you used for registration you don't have to create a new one. Else, you will be directed to create a 'My VMworld' ID.
+* One of the Proctors for the Workshop should have assigned you a Kubernetes Cluster <name> that's already pre-created and assigned to you, please have the cluster name handy. ( It's on the note you got!)
 * If you haven't received the invitation email or do not know the name of the Kubernetes Cluster assigned to you, please reach out to one of the proctors.
 
-### 2. Download VKE CLI and Kubectl
-The VKE CLI will help us interact with the platform, fetch us the tokens needed to get authenticated access to the Kubernetes cluster
+### 2. Download Cloud PKS CLI and Kubectl
+The CLoud PKS(VKE) CLI will help us interact with the platform, fetch us the tokens needed to get authenticated access to the Kubernetes cluster
 
 #### Procedure
 1. In a browser, launch the VMware Cloud Services console.
 https://console.cloud.vmware.com/
 2. Log in to your VMware Cloud services organization.
-3. On the VMware Kubernetes Engine tile, click Open.
-This takes you to the VKE console.
-4. Click on 'Developer Center', once there click the text 'DOWNLOAD THE VKE CLI'. Click on 'Downloads' and select the version based on the operating system you are working on.
-5. Also on the same page, download `kubectl` by clicking the downalod button under the kubectl tile.
+3. On the VMware Cloud PKS tile, click Open.
+This takes you to the Cloud PKS console.
+4. Click on 'Developer Center', once there click the text 'DOWNLOAD THE VMWARE CLOUD PKS CLI'. Click on 'Downloads' and select the version based on the operating system you are working on.
+_NOTE: The Cloud PKS CLI is called 'vke' ( The product was originally called VKE)_
+5. Also on the same page, download `kubectl` by clicking the download button under the kubectl tile.
 6. After the download completes, move the vke executable to a common bin directory (for example,
 ~/bin or %UserProfile%\bin).
 *  For Linux or Mac OS X:
