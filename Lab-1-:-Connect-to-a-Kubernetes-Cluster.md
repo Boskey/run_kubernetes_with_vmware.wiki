@@ -84,8 +84,38 @@ This will fetch the authentication token for your cluster and store it in your ~
 
 ### 5. Access Kubernetes Cluster via Kubectl 
 
-You should now be able to interact with your cluster using kubectl, give kubectl a try , run below commands to see your cluster Pods and Services
+You should now be able to interact with your cluster using kubectl, give kubectl a try, run below commands to see your cluster Pods and Services
 
 * `kubectl get pods` - Fetches the pods currently deployed in the cluster.
 * `kubectl get svc` - Fetches the various services currently created in the cluster.
+
+
+### 6. View Kubernetes Resources
+
+Kubernetes can be accessed using CLI (kubectl) or the Kubernetes Dashboard(UI). Let's take a look at the Dashboard to see how various object/resources are created in the cluster to support 
+
+1. Create a new Deployment
+
+Login to VMware Cloud PKS Console--> Click on your Cluster Name --> Actions --> Open K8s UI
+You will be in the default Namespace.
+Click 'Deployments' in the Left Hand Side Navigation Bar. Then Click on the * + Create* button
+Click on the tab 'Create an App'
+
+Give the following inputs 
+
+* App Name: `nginx`
+* Container Image: `nginx`
+* Number of Pods: `2`
+* Service: `Internal`
+* Port: `80`
+* Target Port: `8080`
+
+Click Deploy
+
+
+
+
+
+
+
 
