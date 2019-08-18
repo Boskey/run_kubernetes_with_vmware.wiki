@@ -2,7 +2,7 @@
 
 The wiki has instructions for the Hands on exercises that will be conducted during the Workshop. We will be using VMware Kubernetes Engine(VKE) for the labs. VKE already has Kubernetes clusters pre-provisioned for this workshop. You have been assigned to a pre-provisioned cluster in VKE. The clusters will be available 24 hours after the workshop if you need to continue working on them.
 
-## Setup/Configuration
+## Lab 1: Setup/Configuration
 
 ### 1. Register/Login to VKE
 * By now you should have an invitation email to login to VMware Kubernetes Engine (VKE), please follow instructions in the email to sign-up as a user for VKE 
