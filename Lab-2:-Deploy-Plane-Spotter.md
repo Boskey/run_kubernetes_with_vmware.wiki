@@ -1,7 +1,7 @@
 # Deploy Plane Spotter App
 
 ## Overview of App
-Now that we have a Kubernetes cluster, let's look at the magic of Kubernetes by deploying an application. For this exercise we will be using an app called 'planespotter' developed by the very talented @yfauser [here](https://github.com/yfauser/planespotter). Planespotter essentially lets you query Aircraft data from FAA. It has the following components
+For this exercise we will be using an app called 'planespotter'. Planespotter essentially lets you query Aircraft data from FAA. It has the following components
 1. Front-end: User interface to take queries and showcase results
 2. API App server: to retrieve data from DB
 3. MySQL DB: Stores Aircraft registration data from FAA
@@ -15,20 +15,20 @@ Go ahead, take a look at the planespotter deployment YAML here! https://github.c
 
 ## Deployment Procedure
 
-With Kubernetes, each component needed for the app is defined in the deployment YAML. The deployment YAML identifies the base container image , the dependencies needed from the infrastructure etc. The yaml files also creates a API service that frontends the component-pod.
+With Kubernetes, each component needed for the app is defined in the deployment YAML. The deployment YAML identifies the base container image, the dependencies needed from the infrastructure, etc. The YAML files also create an API service that frontends the component-pod.
 
-1. Create namespace "planespotter" and use that namespace as default
+1. Create namespace "planespotter" and use that namespace as the default
 
 `kubectl create ns planespotter`
 
 `kubectl config set-context kubernetes-admin@kubernetes --namespace planespotter`
 
-This will create a private namespace for us to deploy all the application components into.
+This will create a private namespace for us to deploy all the application components.
 Verify your namespace has been created
 
 `kubectl get namespaces`
 
-You should see the planespotter namespace created along with others like, vke-system, kube-system etc.
+You should see the planespotter namespace created along with others like vke-system, kube-system etc.
 
 2. Create a persistent volume claim for mysql
 
