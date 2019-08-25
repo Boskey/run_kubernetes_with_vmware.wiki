@@ -115,7 +115,7 @@ Give the following inputs
 
 Click Deploy
 
-This will Deploy Nginx, an http Proxy server.
+This will Deploy Nginx, an http Proxy server. (_tip: Wait a few seconds to refresh the page)_
 
 Wait for a few seconds and refresh the page. Observe the various Kubernetes objects that were created for this Deployment by clicking on 'Pods', 'Deployments', 'Services', 'Replica Sets' etc. in the LHS Menu.
 
