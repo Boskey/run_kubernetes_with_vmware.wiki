@@ -100,7 +100,8 @@ Login to VMware Cloud PKS Console--> Click on Smart Clusters in the LHS menu -->
 
 You will be in the default Namespace.
 
-Click 'Deployments' in the Left Hand Side Navigation Bar. Then Click on the * + Create* button
+Click 'Deployments' in the Left Hand Side Navigation Bar. Then Click on the * + Create* button on the top RHS of the page.
+
 Click on the tab 'Create an App'
 
 Give the following inputs 
