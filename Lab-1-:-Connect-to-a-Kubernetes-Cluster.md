@@ -96,7 +96,7 @@ Kubernetes can be accessed using CLI (kubectl) or the Kubernetes Dashboard(UI). 
 
 1. Create a new Deployment
 
-Login to VMware Cloud PKS Console--> Click on your Cluster Name --> Actions --> Open K8s UI
+Login to VMware Cloud PKS Console--> Click on Smart Clusters in the LHS menu --> Click on your Cluster Name --> Actions --> Open K8s UI (_Tip: Use the search filter on the name field to find your cluster_)
 You will be in the default Namespace.
 Click 'Deployments' in the Left Hand Side Navigation Bar. Then Click on the * + Create* button
 Click on the tab 'Create an App'
